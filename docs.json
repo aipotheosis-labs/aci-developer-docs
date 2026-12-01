@@ -178,5 +178,15 @@
      "chatgpt",
      "claude"
    ]
- }
+ },
+  "redirects": [
+    {
+      "source": "/api-reference/introduction",
+      "destination": "/api-reference/overview"
+    },
+    {
+      "source": "/core-concepts/linked-accounts",
+      "destination": "/core-concepts/linked-account"
+    }
+  ]
 }
